@@ -21,5 +21,9 @@ class Player:
     #Get coin side
     def get_coin_side(self):
         return self.__coin.get_sideup()
+    
+    #Adds coins to wallet
+    def win_coin(self):
+        self.__wallet += 1
 
     
