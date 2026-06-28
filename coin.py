@@ -10,3 +10,9 @@ import random as r
 class Coin:
     def __init__(self):
         self.__sideup = 'Heads'
+    
+    def toss(self):
+        if r.randint(0, 1) == 0:
+            self.__sideup = 'Heads'
+        else:
+            self.__sideup = 'Tails'
