@@ -13,3 +13,7 @@ class Player:
         self.__name = name
         self.__wallet = 20
         self.__coin = Coin()
+#Toss coin
+    def toss_coins(self):
+        self.__coin.toss()
+    
