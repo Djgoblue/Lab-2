@@ -30,8 +30,10 @@ class Player:
     def lose_coin(self):
         self.__wallet -= 1
     
-    # Returns value of wallet
+    #Returns value of wallet
     def get_wallet(self):
         return self.__wallet
     
-    
+    #Returns name of player
+    def get_name(self):
+        return self.__name
