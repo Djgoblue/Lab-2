@@ -26,4 +26,8 @@ class Player:
     def win_coin(self):
         self.__wallet += 1
 
+    #Subtracts coins from wallet
+    def lose_coin(self):
+        self.__wallet -= 1
+    
     
