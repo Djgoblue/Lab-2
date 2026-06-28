@@ -13,7 +13,13 @@ class Player:
         self.__name = name
         self.__wallet = 20
         self.__coin = Coin()
-#Toss coin
+    
+    #Toss coin
     def toss_coins(self):
         self.__coin.toss()
+    
+    #Get coin side
+    def get_coin_side(self):
+        return self.__coin.get_sideup()
+
     
