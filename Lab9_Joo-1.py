@@ -29,3 +29,18 @@ def main():
 
         print(f"\n{player1.get_name()} tossed {coin1}.")
         print(f"{player2.get_name()} tossed {coin2}.")
+
+        #Determine winner
+        if coin1 == coin2:
+            print("Player 1 wins!")
+            player1.win_coin()
+            player2.lose_coin()
+        else:
+            print("Player 2 wins!")
+            player2.win_coin()
+            player1.lose_coin()
+        
+        print(f"\n{player1.get_name()} has {player1.get_wallet()} coins.")
+        print(f"{player2.get_name()} has {player2.get_wallet()} coins.")
+
+        
