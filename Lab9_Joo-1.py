@@ -9,9 +9,23 @@ from player import Player
 
 def main():
     print("Coin Match Game")
+    
     #Set up players
     player1 = Player('Player 1')
     player2 = Player('Player 2')
     print(f"{player1.get_name()} has {player1.get_wallet()} coins.")
     print(f"{player2.get_name()} has {player2.get_wallet()} coins.")
 
+    #Main loop
+    choice = input("\nDo you want to play? (yes/no): ")
+
+    while choice == "yes":
+        player1.toss_coins()
+        player2.toss_coins()
+
+        #Get coin sides
+        coin1 = player1.get_coin_side()
+        coin2 = player2.get_coin_side()
+
+        print(f"\n{player1.get_name()} tossed {coin1}.")
+        print(f"{player2.get_name()} tossed {coin2}.")
