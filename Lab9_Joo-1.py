@@ -18,7 +18,7 @@ def main():
 
     #Main loop
     choice = input("\nDo you want to play? (yes/no): ")
-
+    
     while choice == "yes":
         player1.toss_coins()
         player2.toss_coins()
@@ -49,3 +49,14 @@ def main():
         #Score check
         print(f"Player 1: {player1.get_wallet()} coins.")
         print(f"Player 2: {player2.get_wallet()} coins.")
+
+        if player1.get_wallet() > player2.get_wallet():
+            print("Player 1 wins!")
+        
+        elif player1.get_wallet() < player2.get_wallet():
+            print("Player 2 wins!")
+
+        else:
+            print("It's a tie!")
+
+main()
