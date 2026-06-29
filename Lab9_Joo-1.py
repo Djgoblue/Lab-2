@@ -43,4 +43,9 @@ def main():
         print(f"\n{player1.get_name()} has {player1.get_wallet()} coins.")
         print(f"{player2.get_name()} has {player2.get_wallet()} coins.")
 
-        
+        #Replay option
+        choice = input("\nDo you want to play again? (yes/no): ")
+
+        #Score check
+        print(f"Player 1: {player1.get_wallet()} coins.")
+        print(f"Player 2: {player2.get_wallet()} coins.")
